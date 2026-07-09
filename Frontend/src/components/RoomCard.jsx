@@ -1,4 +1,5 @@
 import '../styles/RoomCard.css';
+import PlaceIcon from '@mui/icons-material/Place';
 
 export default function RoomCard ({room, onClick}){
     return(
@@ -12,7 +13,7 @@ export default function RoomCard ({room, onClick}){
             </div>
             <div className="room-info">
                 <h3>{room.title}</h3>
-                <p className="room-city ">{room.city}</p>
+                <p className="room-city "><PlaceIcon fontSize='inherit'/>{room.city}</p>
                 <p className="room-type">{room.type}</p>
                 <p className="room-price">Rs. {room.price}/month</p>
             </div>

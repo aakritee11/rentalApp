@@ -4,6 +4,7 @@ import axios from 'axios';
 import '../styles/Dashboard.css';
 import { deleteRoom } from "../services/roomServices";
 import server from "../environment.js"
+import BackupIcon from '@mui/icons-material/Backup';
 
 
 
@@ -275,7 +276,7 @@ useEffect(() => {
 <div className="form-group">
   
   <div className="photo-dropzone" onClick={() => fileInputRef.current.click()}>
-    <span className="photo-dropzone-icon">📷</span>
+    <span className="photo-dropzone-icon"><BackupIcon fontSize="medium"/></span>
     <span>Click to upload photos</span>
     <small>JPG, PNG, WEBP — multiple allowed</small>
   </div>

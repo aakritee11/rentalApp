@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import "../styles/Footer.css";
+import NorthIcon from '@mui/icons-material/North';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -19,7 +20,7 @@ export default function Footer() {
     }}>
       <div className="footer-container">
        
-        <p className="btn-to-top" onClick={toTop}>Back to top⬆️</p>
+        <p className="btn-to-top" onClick={toTop}>Back to top<NorthIcon fontSize="inherit"/></p>
         <div className="footer-section">
           <h3>RentNepal</h3>
           <p>Find your perfect rental property!</p>

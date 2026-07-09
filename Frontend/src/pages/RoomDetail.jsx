@@ -4,6 +4,12 @@ import axios from 'axios';
 import '../styles/RoomDetail.css';
 import { deleteRoom } from '../services/roomServices';
 import server from '../environment';
+import PlaceIcon from '@mui/icons-material/Place';
+import DeleteIcon from '@mui/icons-material/Delete';
+import EditIcon from '@mui/icons-material/Edit';
+import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder';
+import CheckIcon from '@mui/icons-material/Check';
+
 
 function RoomDetail() {
   const { id } = useParams();
@@ -116,7 +122,7 @@ const handleInterest = async () => {
       {/* room info */}
       <div className="detail-info">
         <h2>{room.title}</h2>
-        <p className="detail-city">📍 {room.city}</p>
+        <p className="detail-city"><PlaceIcon fontSize='inherit'/> {room.city}</p>
         <p className="detail-type">Type: {room.type}</p>
         <p className="detail-price">Rs. {room.price}/month</p>
         <p className="detail-description">{room.description}</p>
@@ -125,10 +131,10 @@ const handleInterest = async () => {
          {isOwner && (
             <div className="owner-actions">
               <button className="btn-edit" onClick={handleEdit}>
-                ✏️ Edit
+                <EditIcon fontSize='inherit'/> Edit
               </button>
               <button className="btn-delete" onClick={handleDelete}>
-                🗑️ Delete
+                <DeleteIcon fontSize='inherit'/> Delete
               </button>
             </div>
           )}
@@ -155,7 +161,13 @@ const handleInterest = async () => {
               onClick={handleInterest}
               disabled={isInterested}
           >
-               {isInterested ? '✓ Already Interested' : '❤️ I\'m Interested'}
+               {isInterested ? 
+               <>
+               <CheckIcon fontSize='inherit'/> Already Interested
+               </> :
+               <>
+               <FavoriteBorderIcon fontSize='inherit'/> I'm Interested
+               </> }
          </button>
           )}
          
