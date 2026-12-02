@@ -7,10 +7,13 @@ import authRoutes from "./routes/auth.js";
 import roomRoutes from "./routes/room.js";
 import uploadRoute from "./routes/upload.js";
 import inquiryRoute from "./routes/inquiry.js";
+import { GoogleGenAI } from "@google/genai";
+
 
 
 
 const app = express();
+const ai = new GoogleGenAI({apiKey:process.env.GEMINI_KEY});
 
 app.use(cors());
 app.use(express.json({limit: '10mb'}));
@@ -39,4 +42,12 @@ app.get("/",(req,res)=>{
       console.log('Server running on port 5000')
    })
   }).catch(e=> console.log(e));
+
+  
+const res = await ai.models.generateContent({
+   model:'gemini-3.5-flash',
+   contents: 'say hello in 4 different languages'
+})
+
+console.log(res.text);
 
