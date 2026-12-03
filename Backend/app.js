@@ -8,6 +8,7 @@ import roomRoutes from "./routes/room.js";
 import uploadRoute from "./routes/upload.js";
 import inquiryRoute from "./routes/inquiry.js";
 import { GoogleGenAI } from "@google/genai";
+import router from "./routes/chats.js";
 
 
 
@@ -28,6 +29,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/rooms', roomRoutes);
 app.use('/api/upload', uploadRoute);
 app.use('/api/inquiries', inquiryRoute);
+app.use("/api/chat", router);
 
 app.get("/",(req,res)=>{
   res.json({message: "Backend is running!"}) 
@@ -48,6 +50,7 @@ const res = await ai.models.generateContent({
    model:'gemini-3.5-flash',
    contents: 'say hello in 4 different languages'
 })
+
 
 console.log(res.text);
 
