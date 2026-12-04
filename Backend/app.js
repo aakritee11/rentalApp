@@ -47,7 +47,7 @@ app.get("/",(req,res)=>{
 
   
 const res = await ai.models.generateContent({
-   model:'gemini-3.5-flash',
+   model:'gemini-3.5-flash-lite',
    contents: 'say hello in 4 different languages'
 })
 

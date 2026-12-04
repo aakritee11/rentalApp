@@ -5,7 +5,7 @@ import {Room} from "../models/room.js";
 
  const router = express.Router();
  const ai = new GoogleGenAI({apiKey:process.env.GEMINI_KEY});
- const MODEL = 'gemini-3.5-flash';
+ const MODEL = 'gemini-3.5-flash-lite';
 
  const SYSTEM_PROMPT = `You are RentNepal's assistant. Help renters find listings.
 Use the searchListings tool for any search request, using only filters the user mentioned.
