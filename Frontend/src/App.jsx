@@ -8,6 +8,7 @@ import { Routes, Route } from 'react-router-dom'
 import RoomDetail from './pages/RoomDetail'
 import Dashboard from './pages/Dashboard'
 import Profile from './pages/Profile'
+import ChatBot from './components/ChatBot'
 
 function App() {
   
@@ -23,7 +24,9 @@ function App() {
         <Route path='/rooms/:id' element={<RoomDetail/>}/>
          <Route path='/dashboard' element={<Dashboard/>}/>
          <Route path='/profile' element={<Profile/>}/>
+         
       </Routes>
+       <ChatBot/>
       <div>
         
       </div>
