@@ -135,15 +135,15 @@ Authorization: Bearer <token>
 
 ### Home Page
 
-![Home Page](./screenshots/HomePage.png)
+![Home Page](./Screenshots/HomePage.png)
 
 ### Auth Page
 
-![Auth Page](./screenshots/authPage.png)
+![Auth Page](./Screenshots/authPage.png)
 
 ### Listing Card
 
-![Room Card](./screenshots/RoomCard.png)
+![Room Card](./Screenshots/RoomCard.png)
 
 ## 🚀 Live Demo
 
