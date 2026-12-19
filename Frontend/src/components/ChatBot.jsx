@@ -1,6 +1,8 @@
 import  { useState, useRef, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import "../styles/ChatBot.css";
+import AssistantIcon from '@mui/icons-material/Assistant';
+import CloseIcon from '@mui/icons-material/Close';
 
 const API_URL = import.meta.env.VITE_API_URL;
  
@@ -56,7 +58,7 @@ const listingId = pathname.match(/\/listings\/([^/]+)/)?.[1];
   return (
     <>
       <button className="chat-fab" onClick={() => setOpen(!open)}>
-        {open ? "✕" : "💬"}
+        {open ? <CloseIcon/> : <AssistantIcon/>}
       </button>
 
       {open && (
