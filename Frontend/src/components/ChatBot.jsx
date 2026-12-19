@@ -30,7 +30,7 @@ const listingId = pathname.match(/\/listings\/([^/]+)/)?.[1];
     setLoading(true);
 
     try {
-      const res = await fetch(API_URL+'/api/chat', {
+      const res = await fetch(API_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
        body: JSON.stringify({ message: text, history, listingId }),
