@@ -43,6 +43,7 @@
 }
 
 @media (max-width: 480px) {
+  .home-container { padding: 1rem; }
   .search-bar {
     flex-direction: column;
     gap: 0.75rem;
@@ -52,11 +53,17 @@
   .search-select,
   .search-btn {
     width: 100%;
+    min-width: 0;
   }
   
   .rooms-grid {
     grid-template-columns: 1fr;
   }
+}
+
+@media (min-width: 481px) and (max-width: 700px) {
+  .search-input-wrapper { flex-basis: 100%; }
+  .search-select { flex: 1 1 45%; }
 }
 
 .search-btn {

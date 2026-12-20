@@ -259,10 +259,11 @@
 
   .my-room-actions {
     width: 100%;
+    flex-wrap: wrap;
   }
 
   .my-room-actions button {
-    flex: 1;
+    flex: 1 1 120px;
     text-align: center;
   }
 
@@ -299,6 +300,12 @@
   .inquiry-card p {
     font-size: 0.9rem;
   }
+}
+
+@media (max-width: 380px) {
+  .dashboard-container { padding-inline: .75rem; }
+  .dashboard-form { padding: .8rem; }
+  .my-room-card { padding: .75rem; }
 }
 
 /* ============ Small phones ============ */

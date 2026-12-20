@@ -25,3 +25,17 @@
 .chat-input { display: flex; gap: 6px; padding: 10px; border-top: 1px solid #eee; }
 .chat-input input { flex: 1; padding: 8px 10px; border: 1px solid #ccc; border-radius: 8px; }
 .chat-input button { padding: 8px 14px; border: none; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; }
+
+@media (max-width: 480px) {
+  .chat-fab { right: 12px; bottom: 12px; width: 44px; height: 44px; }
+  .chat-window {
+    right: 8px;
+    bottom: 66px;
+    width: calc(100vw - 16px);
+    max-width: 380px;
+    height: min(70dvh, 520px);
+  }
+  .chat-input { gap: 6px; }
+  .chat-input input { min-width: 0; }
+  .chat-input button { padding-inline: 10px; }
+}

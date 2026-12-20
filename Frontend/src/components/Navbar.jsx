@@ -3,9 +3,11 @@ import { useState } from "react";
 import { useAuth } from "../context/AuthContext.jsx";
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
+import LightModeIcon from '@mui/icons-material/LightMode';
+import DarkModeIcon from '@mui/icons-material/DarkMode';
 import "../styles/Navbar.css";
 
-export default function Navbar(){
+export default function Navbar({ theme, onToggleTheme }){
   const {token, user, logout} = useAuth();
   const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
@@ -22,7 +24,7 @@ const closeMenu = ()=>{
 }
 
     return(
-      <nav style={{
+      <nav className="site-navbar" style={{
         display:'flex',
         justifyContent:'space-between',
         alignItems: 'center',
@@ -50,6 +52,10 @@ const closeMenu = ()=>{
           
          
           >
+            <button className="theme-toggle" type="button" onClick={() => { onToggleTheme(); closeMenu(); }} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}>
+              {theme === 'dark' ? <LightModeIcon fontSize="small" /> : <DarkModeIcon fontSize="small" />}
+              <span>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</span>
+            </button>
             <Link 
             to='/' 
             onClick={closeMenu}

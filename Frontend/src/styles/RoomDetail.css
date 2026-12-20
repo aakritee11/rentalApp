@@ -50,7 +50,7 @@
 .detail-price {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #1a1a2e;
+  color: var(--price-color, #21102f);
   margin-bottom: 1rem;
 }
 
@@ -338,17 +338,17 @@
   .detail-price {
   font-size: 1.5rem;
   font-weight: bold;
-  color:rgb(16, 10, 66);
+  color: var(--price-color, #21102f);
   margin-bottom: 1rem;
 }
 .detail-info h2 {
   font-size: 1.8rem;
   margin-bottom: 0.5rem;
-  color: rgb(16, 10, 66);
+  color: var(--text-h);
 }
 
   .detail-city {
-  color:rgb(16, 10, 66);;
+  color: var(--text);
   margin-bottom: 0.5rem;
 }
 
@@ -410,5 +410,17 @@
 .status {
   color: #666;
   font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .detail-container { margin: 1rem auto; padding-inline: 1rem; }
+  .detail-photos { gap: .5rem; margin-bottom: 1.25rem; }
+  .detail-photos img { max-height: 260px; }
+  .detail-info h2 { font-size: 1.4rem; overflow-wrap: anywhere; }
+  .contact-section { padding: 1rem; }
+  .modal-overlay { padding: .5rem; }
+  .modal-header, .modal-content form { padding: 1rem; }
+  .modal-actions { flex-direction: column; gap: .5rem; }
+  .modal-actions button { width: 100%; }
 }
 

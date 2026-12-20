@@ -47,13 +47,8 @@
 
 .room-price {
   font-weight: bold;
-  color: rgb(218, 217, 225);
+  color: var(--price-color, #21102f);
   margin-top: 0.5rem;
   font-size: 1.1rem;
 }
 
-@media(max-width: 768px){
-   .room-price {
-  color:rgb(16, 10, 66);
-}
-}
